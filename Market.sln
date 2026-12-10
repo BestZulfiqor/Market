@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructure", "Infrastructure\Infrastructure.csproj", "{F8D02892-6FDC-4E45-AA6D-8B870807CE94}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core", "Core\Core.csproj", "{9D90B273-8C18-4EAB-B361-472E6FAC64FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApi", "WebApi\WebApi.csproj", "{01975F70-FE00-46E5-B486-1462BA19AD5D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8D02892-6FDC-4E45-AA6D-8B870807CE94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8D02892-6FDC-4E45-AA6D-8B870807CE94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8D02892-6FDC-4E45-AA6D-8B870807CE94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8D02892-6FDC-4E45-AA6D-8B870807CE94}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D90B273-8C18-4EAB-B361-472E6FAC64FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D90B273-8C18-4EAB-B361-472E6FAC64FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D90B273-8C18-4EAB-B361-472E6FAC64FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D90B273-8C18-4EAB-B361-472E6FAC64FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01975F70-FE00-46E5-B486-1462BA19AD5D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01975F70-FE00-46E5-B486-1462BA19AD5D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01975F70-FE00-46E5-B486-1462BA19AD5D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01975F70-FE00-46E5-B486-1462BA19AD5D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
