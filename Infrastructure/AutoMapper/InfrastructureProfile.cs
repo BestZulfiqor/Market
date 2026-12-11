@@ -28,13 +28,18 @@ public class InfrastructureProfile : Profile
         CreateMap<OrderDetail, GetOrderDetailDto>();
         CreateMap<CreateOrderDetailDto, OrderDetail>();
         CreateMap<UpdateOrderDetailDto, OrderDetail>();
-        
-        CreateMap<Cart, GetCartDto>();
+
+        CreateMap<Cart, GetCartDto>()
+            .ForMember(d => d.CartId, o => o.MapFrom(s => s.Id))
+            .ForMember(d=>d.Items, o => o.MapFrom(s => s.CartItems))
+            .ForMember(d => d.Total, o => o.MapFrom(s => s.CartItems.Sum(ci => ci.Quantity * ci.Product.Price)));
         CreateMap<CreateCartDto, Cart>();
         CreateMap<UpdateCartDto, Cart>();
         
-        CreateMap<CartItem, GetCartItemDto>();
+        CreateMap<CartItem, GetCartItemDto>()
+            .ForMember(d => d.SumPrice, o => o.MapFrom(s => s.Quantity * s.Product.Price));
         CreateMap<CreateCartItemDto, CartItem>();
-        CreateMap<UpdateCartItemDto, CartItem>();
+        CreateMap<UpdateCartItemDto, CartItem>();  
+        
     }
 }

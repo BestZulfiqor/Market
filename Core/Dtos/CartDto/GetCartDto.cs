@@ -1,8 +1,10 @@
+using Core.Dtos.CartItemDto;
+
 namespace Core.Dtos.CartDto;
 
 public class GetCartDto
 {
-    public int Id { get; set; }
-    public int UserId { get; set; }
-    public DateTimeOffset CreatedAt { get; set; }
+    public int CartId { get; set; }
+    public List<GetCartItemDto> Items { get; set; } = new();
+    public decimal Total { get; set; }
 }

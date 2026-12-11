@@ -56,9 +56,4 @@ public class UserService(DataContext context, IMapper mapper) : IUserService
             ? new Response<string>(HttpStatusCode.BadRequest, "Failed to delete user")
             : new Response<string>("User deleted successfully");
     }
-
-    public async Task<Response<GetCartDto>> AddProductToCartItemAsync(int userId, CreateCartDto dto)
-    {
-        
-    }
 }
